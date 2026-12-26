@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Andrés Dávila | Desarrollador full stack</title>
+  <meta name="description" content="Andrés Dávila, desarrollador full stack. Interfaz, lógica y datos, con criterio de diseño y la IA como copiloto.">
+  <meta name="theme-color" content="#b8ee3a">
+  <!-- Vista previa al compartir el enlace en LinkedIn, WhatsApp, etc. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Andrés Dávila | Desarrollador full stack">
+  <meta property="og:description" content="Interfaz, lógica y datos, con criterio de diseño y la IA como copiloto.">
+  <meta property="og:url" content="https://8gbderam.github.io/portfolio/">
+  <meta property="og:image" content="https://8gbderam.github.io/portfolio/assets/img/vista-previa.jpg">
+  <link rel="icon" href="assets/img/icono.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a href="#contenido" class="saltar">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="ancho cabecera-fila">
+      <a href="#inicio" class="marca">Andrés Dávila</a>
+      <nav class="menu" aria-label="Principal">
+        <a href="#servicios">Qué hago</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Portada -->
+    <section id="inicio" class="portada">
+      <div class="ancho portada-fila">
+        <div>
+          <h1>Andrés Dávila, desarrollador full stack</h1>
+          <p class="entradilla">
+            Construyo webs completas: lo que se ve y lo que las hace funcionar. Diseño la interfaz, programo
+            la lógica y organizo los datos.
+          </p>
+          <div class="acciones">
+            <a href="#proyectos" class="boton">Ver proyectos</a>
+            <a href="#contacto" class="enlace">Hablemos</a>
+          </div>
+        </div>
+
+        <!-- Ventanas con los proyectos. js/main.js permite arrastrarlas y traerlas delante. -->
+        <div class="ventanas">
+          <img src="assets/img/figuras/estrella.svg" class="figura f-estrella" width="120" height="120" alt="">
+          <img src="assets/img/figuras/globo.svg" class="figura f-globo" width="120" height="120" alt="">
+          <button type="button" class="ventana" data-lugar="3" aria-label="Traer delante Winrates de Guilty Gear">
+            <span class="ventana-barra">Winrates de Guilty Gear</span>
+            <img src="assets/img/guilty-gear.webp" width="1280" height="800" alt="" draggable="false">
+          </button>
+          <button type="button" class="ventana" data-lugar="2" aria-label="Traer delante Tarot del Día">
+            <span class="ventana-barra">Tarot del Día</span>
+            <img src="assets/img/tarot-extension.webp" width="1280" height="800" alt="" draggable="false">
+          </button>
+          <button type="button" class="ventana" data-lugar="1" aria-label="Traer delante Señales del Universo">
+            <span class="ventana-barra">Señales del Universo</span>
+            <img src="assets/img/tarot-web.webp" width="1280" height="800" alt="" draggable="false">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qué hago -->
+    <section id="servicios" class="ancho bloque">
+      <h2>De la idea a la web publicada</h2>
+      <div class="servicios">
+        <article>
+          <img src="assets/img/figuras/ventana.svg" class="figura" width="120" height="120" alt="">
+          <h3>Frontend</h3>
+          <p>
+            Páginas claras, rápidas y cómodas en cualquier pantalla. Hago buscadores, calendarios,
+            formularios por pasos y paneles que se entienden sin manual.
+          </p>
+        </article>
+        <article>
+          <img src="assets/img/figuras/datos.svg" class="figura" width="120" height="120" alt="">
+          <h3>Backend</h3>
+          <p>
+            La lógica que decide qué pasa con cada clic: qué se guarda, qué se comprueba y quién puede ver
+            cada cosa. Es la parte en la que me estoy especializando.
+          </p>
+        </article>
+        <article>
+          <img src="assets/img/figuras/formas.svg" class="figura" width="120" height="120" alt="">
+          <h3>Diseño</h3>
+          <p>
+            He trabajado haciendo campañas, marcas y piezas para eventos. Paso de una idea a una pantalla
+            terminada sin que nadie me la dé dibujada.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="proyectos">
+      <div class="ancho bloque">
+        <div class="titulo">
+          <h2>Proyectos</h2>
+          <img src="assets/img/figuras/flor.svg" class="figura" width="120" height="120" alt="">
+        </div>
+
+        <article class="proyecto">
+          <a href="../Prueba-pagina-web/" class="proyecto-imagen" tabindex="-1" aria-hidden="true">
+            <img src="assets/img/tarot-web.webp" width="1280" height="800" alt="" loading="lazy">
+          </a>
+          <div class="proyecto-texto">
+            <h3>Señales del Universo</h3>
+            <p class="grande">Una consulta entera dentro de una web: reservas, clientes y agenda.</p>
+            <p>
+              Tiene dos caras. El cliente elige servicio, día y hora, y gestiona sus citas. El profesional
+              entra en su panel, ve la agenda y decide cuándo está disponible.
+            </p>
+            <p>
+              Lo difícil estaba en el calendario: solo ofrece las horas que de verdad están libres y se pone
+              al día cuando alguien reserva, cambia o cancela.
+            </p>
+            <div class="acciones">
+              <a href="../Prueba-pagina-web/" class="boton">Abrir la web</a>
+              <a href="https://github.com/8GBdeRAM/Prueba-pagina-web" class="enlace">Ver el código</a>
+            </div>
+            <p class="nota">Versión de demostración: los datos se guardan en tu navegador.</p>
+          </div>
+        </article>
+
+        <article class="proyecto">
+          <a href="../Proyecto-Final/" class="proyecto-imagen" tabindex="-1" aria-hidden="true">
+            <img src="assets/img/guilty-gear.webp" width="1280" height="800" alt="" loading="lazy">
+          </a>
+          <div class="proyecto-texto">
+            <h3>Winrates de Guilty Gear</h3>
+            <p class="grande">Datos de un juego de lucha convertidos en decisiones.</p>
+            <p>
+              Eliges dos personajes y la web calcula quién parte con ventaja. También puedes buscar entre
+              todas las fichas y apuntar tus propios consejos para cada enfrentamiento.
+            </p>
+            <p>
+              Los datos están separados de la página, así que se pueden actualizar sin tocar el diseño. Lo
+              que escribes sigue ahí cuando vuelves a entrar.
+            </p>
+            <div class="acciones">
+              <a href="../Proyecto-Final/" class="boton">Abrir la web</a>
+              <a href="https://github.com/8GBdeRAM/Proyecto-Final" class="enlace">Ver el código</a>
+            </div>
+            <p class="nota">
+              Proyecto no oficial, sin relación con Arc System Works. Los personajes y las imágenes de
+              Guilty Gear son de sus autores.
+            </p>
+          </div>
+        </article>
+
+        <article class="proyecto">
+          <a href="../Prueba-pagina-web/pages/carta-del-dia.html" class="proyecto-imagen" tabindex="-1" aria-hidden="true">
+            <img src="assets/img/tarot-extension.webp" width="1280" height="800" alt="" loading="lazy">
+          </a>
+          <div class="proyecto-texto">
+            <h3>Tarot del Día</h3>
+            <p class="grande">Una carta nueva cada día, sin salir del navegador.</p>
+            <p>
+              Es una extensión: se instala y vive junto a la barra de direcciones. Cada día sale una carta
+              con su mensaje, y guarda un historial de las anteriores.
+            </p>
+            <p>
+              Todo tiene estilo pixel art. Las animaciones y los sonidos de 8 bits están hechos con código, y
+              funciona sin conexión a internet.
+            </p>
+            <div class="acciones">
+              <a href="../Prueba-pagina-web/pages/carta-del-dia.html" class="boton">Probarla</a>
+              <a href="https://github.com/8GBdeRAM/Extension-Tarot-del-Dia" class="enlace">Ver el código</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Inteligencia artificial -->
+    <section id="ia" class="ia">
+      <div class="ancho bloque">
+        <div class="titulo">
+          <div>
+            <h2>La IA es mi copiloto. El volante lo llevo yo.</h2>
+            <p class="entradilla">
+              Trabajo con modelos de inteligencia artificial para ir más rápido y llegar más lejos. Ellos
+              proponen; yo decido qué entra en el proyecto y compruebo que funcione.
+            </p>
+          </div>
+          <img src="assets/img/figuras/copiloto.svg" class="figura grande" width="120" height="120" alt="">
+        </div>
+        <ol class="pasos">
+          <li><h3>Defino</h3><p>Qué hay que resolver, para quién y qué no se puede romper.</p></li>
+          <li><h3>Construyo</h3><p>Avanzo con el modelo por partes pequeñas, fáciles de revisar.</p></li>
+          <li><h3>Reviso</h3><p>Leo lo que propone, corrijo y quito lo que sobra.</p></li>
+          <li><h3>Pruebo</h3><p>En el ordenador y en el móvil, como lo haría quien va a usarlo.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 3D y diseño -->
+    <section id="tresd" class="ancho bloque">
+      <div class="titulo">
+        <div>
+          <h2>También construyo en 3D</h2>
+          <p class="entradilla">
+            Modelos hechos con Blender, desde un producto real hasta un personaje. El 3D me enseñó a mirar un
+            problema por todos los lados antes de darlo por resuelto.
+          </p>
+        </div>
+        <img src="assets/img/figuras/cubo.svg" class="figura grande" width="120" height="120" alt="">
+      </div>
+      <div class="muestras">
+        <figure class="banners">
+          <img src="assets/img/banner-nostalgia.webp" width="1400" height="340" loading="lazy" alt="Banner de Passline para la Noche de la nostalgia, con palmeras y objetos de los años ochenta">
+          <img src="assets/img/banner-oktoberfest.webp" width="1400" height="340" loading="lazy" alt="Banner para el Oktoberfest, con dos jarras de cerveza">
+          <img src="assets/img/banner-fiestas-patrias.webp" width="1400" height="340" loading="lazy" alt="Banner de Passline para las fiestas patrias de Chile, con banderas y globos">
+          <figcaption>Campañas para Passline Chile.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/3d-totem.webp" class="modelo" width="721" height="774" loading="lazy" alt="Modelo 3D de un tótem con pantalla">
+          <figcaption>Tótem con pantalla para una empresa de hardware.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/3d-osage-chan.webp" class="modelo" width="782" height="774" loading="lazy" alt="Modelo 3D de un personaje de estilo anime en blanco y negro">
+          <figcaption>Osage-chan. Personaje original de @NKNK_NGRMS e @inabakumori.</figcaption>
+        </figure>
+      </div>
+      <div class="acciones">
+        <a href="https://www.behance.net/andresdavila12" class="boton">Ver más en Behance</a>
+      </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="sobre-mi" class="franja">
+      <div class="ancho bloque sobre-mi">
+        <div class="retrato">
+          <img src="assets/img/foto.jpg" class="foto" width="471" height="530" loading="lazy" alt="Andrés Dávila">
+          <img src="assets/img/figuras/destello.svg" class="figura f-destello" width="120" height="120" alt="">
+          <img src="assets/img/figuras/arcos.svg" class="figura f-arcos" width="120" height="120" alt="">
+        </div>
+        <div>
+          <h2>Sobre mí</h2>
+          <p class="entradilla">Diseñador que programa y programador que diseña.</p>
+          <p>
+            Empecé haciendo carteles, marcas, vídeo y modelos 3D para empresas y clientes. Allí aprendí a
+            escuchar lo que pide la gente y a encontrar lo que de verdad necesita.
+          </p>
+          <p>
+            Después quise que lo que diseñaba también funcionara. Hoy hago webs de principio a fin y estoy
+            centrado en el backend y en llevar la inteligencia artificial a productos que se usen.
+          </p>
+          <dl class="datos">
+            <div><dt>Diseño y marketing en Passline</dt><dd>De enero de 2023 a febrero de 2024. Campañas, marcas, modelos 3D para anuncios y diseño de espacios para eventos y conciertos.</dd></div>
+            <div><dt>Encargos de 3D y vídeo</dt><dd>Modelos a medida y edición de vídeos para redes.</dd></div>
+            <div><dt>Curso de JavaScript</dt><dd>Coderhouse, diciembre de 2026.</dd></div>
+            <div><dt>Desarrollo de productos audiovisuales multimedia interactivos</dt><dd>Certificado de profesionalidad, Escuela de Artes de Talavera.</dd></div>
+            <div><dt>Idiomas</dt><dd>Español nativo e inglés intermedio (B1).</dd></div>
+            <div><dt>Disponibilidad</dt><dd>Inmediata, jornada completa, en remoto o híbrido.</dd></div>
+          </dl>
+
+          <h3>Con qué trabajo</h3>
+          <table>
+            <tbody>
+              <tr><th scope="row">HTML, CSS, JavaScript, Git y terminal</th><td>Con proyectos publicados</td></tr>
+              <tr><th scope="row">React, Node.js y SQL</th><td>Nivel básico</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contacto">
+      <div class="ancho bloque titulo">
+        <div>
+          <h2>¿Qué construimos?</h2>
+          <p class="entradilla">Cuéntame qué necesitas y te digo cómo lo haría.</p>
+          <div class="acciones">
+            <a href="mailto:tescort0sct@gmail.com" class="boton">tescort0sct@gmail.com</a>
+            <a href="https://www.linkedin.com/in/andres-davila-valery-4247aa352/" class="enlace">LinkedIn</a>
+            <a href="https://github.com/8GBdeRAM" class="enlace">GitHub</a>
+            <a href="https://www.behance.net/andresdavila12" class="enlace">Behance</a>
+          </div>
+        </div>
+        <img src="assets/img/figuras/cara.svg" class="figura grande" width="120" height="120" alt="">
+      </div>
+    </section>
+  </main>
+</body>
+</html>
